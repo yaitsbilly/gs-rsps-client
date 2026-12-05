@@ -1,12 +1,12 @@
 {
-  "version": "3.9.4",
-  "title": "GirSociety Client v3.9.4",
-  "name": "GirSociety Standalone Client (Rev 242)",
-  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.4/GS-Client-Version-3.9.4.jar",
+  "version": "3.9.5",
+  "title": "GirSociety Client v3.9.5 (Rev 243)",
+  "name": "GirSociety Standalone Client (Rev 243)",
+  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.5/GS-Client-Version-3.9.5.jar",
   "fallback_urls": [
-    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.4.jar"
+    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.5.jar"
   ],
-  "sha256": "5a94a31737821345737f76c0d5eafbede542f0a200179b9e1835e0323cbddcc1",
+  "sha256": "2bac74da4a723b1cc13f9041e525f25a92760a4ee97678bab604a42866436594",
   "min_java": 11,
-  "changelog": "- Gambling & Casino Overhaul: Added Blackjack Split & Surrender + Soft totals, custom Dice targets (25+/55+/75+/90+), Mines 1-24 bomb stepper, Random Pick, next-tile odds & post-cashout ghost bombs, structured sync tags for all games, live Inventory GP & Escrow Claim button, high-roller betting rack with clickable shorthand wager input, Session P&L tracker, visual Dice bar / Gold Coin / petaled Flowers / clean Cards, working optional minimap button, ESC/scroll blocking, and fixed capacity, cashout, right-click, and text overflow bugs."
+  "changelog": "OSRS Revision 243 (RuneLite 1.13.9 / OpenRS2 #2778) upgrade with isolated libs_v2_8 runtime cache and in-memory RSA patching."
 }
