@@ -1,13 +1,13 @@
-# Gir-Society RSPS — Rev 242 Server & Client
+# Gir-Society RSPS — Rev 243 Server & Client
 
-[![OSRS Revision](https://img.shields.io/badge/OSRS%20Revision-242-blue.svg?style=for-the-badge&logo=runescape)](https://github.com/yaitsbilly/gs-rsps-client)
+[![OSRS Revision](https://img.shields.io/badge/OSRS%20Revision-243-blue.svg?style=for-the-badge&logo=runescape)](https://github.com/yaitsbilly/gs-rsps-client)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/girsociety)
-[![Engine](https://img.shields.io/badge/Client%20Engine-RuneLite%201.13.6-orange.svg?style=for-the-badge)](https://github.com/yaitsbilly/gs-rsps-client)
-[![Latest Client](https://img.shields.io/badge/Client%20Build-v3.8.5-brightgreen.svg?style=for-the-badge)](https://github.com/yaitsbilly/gs-rsps-client/releases)
+[![Engine](https://img.shields.io/badge/Client%20Engine-RuneLite%201.13.9-orange.svg?style=for-the-badge)](https://github.com/yaitsbilly/gs-rsps-client)
+[![Latest Client](https://img.shields.io/badge/Client%20Build-v3.9.5-brightgreen.svg?style=for-the-badge)](https://github.com/yaitsbilly/gs-rsps-client/releases)
 [![Auto Update](https://img.shields.io/badge/Auto--Update-GitHub%20Releases-green.svg?style=for-the-badge&logo=github)](https://github.com/yaitsbilly/gs-rsps-client/releases)
 [![License](https://img.shields.io/badge/License-ISC-purple.svg?style=for-the-badge)](https://github.com/yaitsbilly/gs-rsps-client)
 
-Welcome to **GirSociety**, a premier Old School RuneScape (OSRS) private game server emulator built on a high-performance **OSRS Revision 242** engine (`RuneLite 1.13.6`). GirSociety blends authentic, bleeding-edge OSRS content (Varlamore, Sailing #23, Desert Treasure 2, Project Rebalance) with an expansive suite of custom systems, crafting engines, pinnacle bosses, mystery crate codex, unique relics, pets, and quality-of-life enhancements.
+Welcome to **GirSociety**, a premier Old School RuneScape (OSRS) private game server emulator built on a high-performance **OSRS Revision 243** engine (`RuneLite 1.13.9`). GirSociety blends authentic, bleeding-edge OSRS content (Varlamore, Sailing #23, Desert Treasure 2, Project Rebalance) with an expansive suite of custom systems, crafting engines, pinnacle bosses, mystery crate codex, unique relics, pets, and quality-of-life enhancements.
 
 ---
 
@@ -32,8 +32,8 @@ An interactive unboxing minigame and reward economy integrated across the entire
 
 ---
 
-### ⚒️ 3. Gir-Society Artisan Forge & Production Codex (566 Recipes)
-GirSociety features a unified, 6-station crafting and production codex with **566 cache-verified recipes** (including 79 custom Codex entries) (`::items` / `::craft` / `::forge` / `::codex` / `::produce`):
+### ⚒️ 3. Gir-Society Artisan Forge & Production Codex (582 Recipes)
+GirSociety features a unified, 6-station crafting and production codex with **582 cache-verified recipes** (`94` custom Codex entries + `488` artisan station recipes) (`::items` / `::craft` / `::forge` / `::codex` / `::produce`):
 * **7 Station Tabs + Live Readiness**: `All`, `⚒ Anvil`, `🔥 Furnace`, `🍖 Cooking`, `💎 Crafting`, `🏹 Fletching`, and `🧪 Herblore` with dynamic sub-category pills, `[✔ Ready Only]` live checks, batch quantity selectors (`1`, `5`, `10`, `X`, `All`), and interactive producing/salvaging actions.
 * **Combat Stats & Mechanics**: Live equipment combat stats grid (Stab/Slash/Crush/Magic/Ranged bonuses, Melee/Ranged strength, Magic dmg %, Prayer, Speed).
 * **Item Infusion & Empowerment**: Combine rare boss drops with base gear to forge fortified and infused equipment (Godswords, Abyssal Tentacles, Avernic/Primordial/Pegasian/Eternal upgrades, Fortified Masori, Torva, Rancour, Bellator/Ultor/Venator/Magus).
@@ -66,8 +66,8 @@ A comprehensive companion system supporting lore, summon animations, Probita aut
 
 ---
 
-### 🏆 7. 24-Skill Prestige System, Active Perks & Prestige Shop
-Master your skills to Level 99 and reset them through **10 prestige tiers** to unlock **24 real gameplay perks** (`::prestige` / `::pshop`):
+### 🏆 7. 24-Skill Prestige System, Dual Active Perks & Prestige Shop
+Master your skills to Level 99 and reset them through **10 prestige tiers** to unlock **primary + secondary perks** across all skills (`::prestige` / `::pshop`):
 * **Combat & Slayer Masteries**: Scaling accuracy, max hit, PvM damage soak, Prayer drain reduction (`-2%/rank`), out-of-combat HP regen, Ranged ammo save, Magic rune save, and bonus Slayer task points.
 * **Skilling & Gathering Masteries**: Double log/ore/fish/herb/rune procs, Smithing bar save, Herblore secondary save, Cooking burn immunity, Agility run restore, and Thieving coin multipliers.
 * **Integrated Prestige Shop**: Redeem Prestige Points directly in the UI for Supply Packs, 50k XP Lamps, Mystery Caskets, GP Pouches, and automatic Silver/Diamond/Mythic Crate Key milestones.
@@ -75,11 +75,12 @@ Master your skills to Level 99 and reset them through **10 prestige tiers** to u
 ---
 
 ### 🎲 8. Provably-Fair Casino & Minigames
-Server-verified wagering games with atomic balance checks and anti-scam guards (`::casino`):
-* **Blackjack**: Full table rules with Hit, Stand, Double Down, and Split.
-* **55x2 High-Roller Dice**: Classic d100 dice rolling with instant payouts.
+Server-verified wagering games with persistent escrow, Session P&L tracking, high-roller betting rack, and anti-scam guards (`::casino`):
+* **Blackjack**: Full table rules with Hit, Stand, Double Down, Split, Surrender, and Soft totals.
+* **Custom-Target Dice**: Classic d100 dice rolling with selectable targets (`25+`, `55+`, `75+`, `90+`) and instant payouts.
+* **Coin Flip (`::flip`)**: Instant 50/50 high-roller heads-or-tails wagering.
 * **Flower Poker**: 5-seed Mithril Seed evaluation ranking hands from High Card to 5 of a Kind.
-* **Mines**: 5x5 minefield grid with scaling multipliers and instant cashout.
+* **Mines**: 5x5 minefield grid with configurable `1–24` bomb stepper, Random Pick, next-tile odds, post-cashout ghost bombs, and instant cashout.
 
 ---
 
@@ -90,9 +91,9 @@ Server-verified wagering games with atomic balance checks and anti-scam guards (
 
 ---
 
-### 🗺️ 10. Teleport Hub, Currency HUD & Modern Combat
-* **Teleport Nexus**: Categorized instant travel across cities, skilling hubs, boss chambers, and wilderness destinations (`::tp`).
-* **Minimap Currency HUD**: Real-time draggable HUD tracking gathering currencies (Mining, Fishing, Woodcutting Coins).
+### 🗺️ 10. Teleport Hub, 5-City Journal Bar & Modern Combat
+* **Teleport Nexus & Distance Pricing**: Categorized instant travel across cities, skilling hubs, boss chambers, minigames (`::mg`), and wilderness destinations (`::tp`) with distance-scaled GP fees (`250–10,000 GP` + underground surcharge) and Wilderness confirmations.
+* **5-City Side-Journal Quick-Teleport Bar**: Instant 1-click travel buttons (Lumbridge, Varrock, Falador, Camelot, Ardougne) inside the Side-Journal (`Interface 119`).
 * **100% Accurate Modern Combat**: Osmumten's Fang 2-roll accuracy, Tumeken's Shadow 3x/4x magic scaling, Scythe 3-hit arc, Soulreaper Axe stacks, Burning Claws, Voidwaker, Arceuus Thralls, Project Rebalance elemental vulnerabilities, and 30+ chargeable items.
 
 ---
@@ -107,8 +108,8 @@ Server-verified wagering games with atomic balance checks and anti-scam guards (
 
 ---
 
-### 🛡️ 12. Staff Management Studio, Botting Studio & 3D World Editor
-* **Admin Control Panel (`Ctrl+F6` Hotkey, Staff-Gated)**: Complete in-client management studio featuring real-time player directory, interactive moderation suite (kick/mute/ban with modal confirmation), 24-skill XP & level studio, and searchable Item Spawner catalog.
+### 🛡️ 12. Staff Management Studio, Ambient Bots, Botting Studio & 3D World Editor
+* **Admin Control Panel (`Ctrl+F6` Hotkey, Staff-Gated)**: Complete in-client management studio featuring 5 tabs (`Moderation`, `Skills & XP`, `Tools`, `Items`, `Bots & World`) + Live World Map HUD for real-time player moderation, 24-skill XP editing, Item Spawner, and server-side Ambient Player Bots (`::bots`).
 * **Gir-Society Botting Studio (`Ctrl+F7` Hotkey)**: GUI task orchestration, barrier-aware highway navigation, looting, and banking available to all players with client-side Wilderness/PKer auto-stop safeguards (`::btele`/`::bbank` are admin-gated on server).
 * **In-Game World & Spawn Studio (`Ctrl+F8` Hotkey, `admin`/`owner` Staff-Gated)**: 3D scene editor allowing admins to place/remove objects, spawn NPCs, visualize bounding boxes, and export map definitions directly to JSON/TOML.
 
@@ -145,11 +146,11 @@ graph LR
 ---
 
 ## 📦 Client Releases & Versioning
-All official client builds are versioned following Semantic Versioning (`v3.8.x`) and published directly to GitHub Release Assets with SHA-256 checksums documented in [`version.json`](version.json).
+All official client builds are versioned following single-digit Semantic Versioning (`v3.9.x`, where minor and patch digits stay `0–9`) and published directly to GitHub Release Assets with SHA-256 checksums documented in [`version.json`](version.json).
 
 ---
 
 ## 💬 Community & Support
 * **Official Discord**: Join our Discord server for updates, announcements, support, and community discussions: [**https://discord.gg/girsociety**](https://discord.gg/girsociety)
 * **GitHub Issues**: Report client bugs or crashes via the [Issues tab](https://github.com/yaitsbilly/gs-rsps-client/issues).
-* **Server Status**: Default server endpoint connects to port `43594` on Revision 242.
+* **Server Status**: Default server endpoint connects to port `43594` on Revision 243.
