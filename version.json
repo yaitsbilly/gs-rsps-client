@@ -1,12 +1,12 @@
 {
-  "version": "3.9.5",
-  "title": "GirSociety Client v3.9.5 (Rev 243)",
+  "version": "3.9.6",
+  "title": "GirSociety Client v3.9.6 (Rev 243)",
   "name": "GirSociety Standalone Client (Rev 243)",
-  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.5/GS-Client-Version-3.9.5.jar",
+  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.6/GS-Client-Version-3.9.6.jar",
   "fallback_urls": [
-    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.5.jar"
+    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.6.jar"
   ],
-  "sha256": "2bac74da4a723b1cc13f9041e525f25a92760a4ee97678bab604a42866436594",
+  "sha256": "619e947074a6192ccc3bf7a7af8987808354835d66e5a63ffa7fe75c84d298b4",
   "min_java": 11,
-  "changelog": "OSRS Revision 243 (RuneLite 1.13.9 / OpenRS2 #2778) upgrade with isolated libs_v2_8 runtime cache and in-memory RSA patching."
+  "changelog": "Removed top-of-screen Casino (Gambling) and Prestige quick-launch buttons; both remain accessible under the Gir-Society Menu."
 }
