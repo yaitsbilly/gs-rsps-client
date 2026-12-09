@@ -1,12 +1,12 @@
 {
-  "version": "3.9.6",
-  "title": "GirSociety Client v3.9.6 (Rev 243)",
+  "version": "3.9.7",
+  "title": "GirSociety Client v3.9.7 (Rev 243)",
   "name": "GirSociety Standalone Client (Rev 243)",
-  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.6/GS-Client-Version-3.9.6.jar",
+  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.7/GS-Client-Version-3.9.7.jar",
   "fallback_urls": [
-    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.6.jar"
+    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.7.jar"
   ],
-  "sha256": "619e947074a6192ccc3bf7a7af8987808354835d66e5a63ffa7fe75c84d298b4",
+  "sha256": "867f1d126816293e010404723c458116d9d3568b2f5cb80adb6892d11d1fe19f",
   "min_java": 11,
-  "changelog": "Removed top-of-screen Casino (Gambling) and Prestige quick-launch buttons; both remain accessible under the Gir-Society Menu."
+  "changelog": "Fixed missing PNG crash fallbacks (DT2 & Hunter Rumours), WorldEditor Ctrl+R/Delete hotkeys & portable export path, chunked [ADMIN_PLAYERS_SYNC] receiver, and Rev 243 launcher label."
 }
