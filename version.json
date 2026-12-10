@@ -1,12 +1,12 @@
 {
-  "version": "3.9.7",
-  "title": "GirSociety Client v3.9.7 (Rev 243)",
+  "version": "3.9.8",
+  "title": "GirSociety Client v3.9.8 (Rev 243)",
   "name": "GirSociety Standalone Client (Rev 243)",
-  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.7/GS-Client-Version-3.9.7.jar",
+  "download_url": "https://github.com/yaitsbilly/gs-rsps-client/releases/download/v3.9.8/GS-Client-Version-3.9.8.jar",
   "fallback_urls": [
-    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.7.jar"
+    "https://github.com/yaitsbilly/gs-rsps-client/releases/latest/download/GS-Client-Version-3.9.8.jar"
   ],
-  "sha256": "867f1d126816293e010404723c458116d9d3568b2f5cb80adb6892d11d1fe19f",
+  "sha256": "4799f14a3d6877d42b6471b9d72c7093bca89b19b718887161ca9d4913b627c8",
   "min_java": 11,
-  "changelog": "Fixed missing PNG crash fallbacks (DT2 & Hunter Rumours), WorldEditor Ctrl+R/Delete hotkeys & portable export path, chunked [ADMIN_PLAYERS_SYNC] receiver, and Rev 243 launcher label."
+  "changelog": "Moderator Ctrl+F6 panel RBAC (Player List, Inspect Stats, Kick, Mute, Unmute, Tele-To, Summon), floating-window menu bleed-through suppression (Admin/Bot/WorldEditor), Forge reflection retry cap, Huey fallback badge icon, and Prestige stale bounds cleanup."
 }
